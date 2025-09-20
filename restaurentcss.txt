@@ -1,0 +1,153 @@
+
+
+
+.col
+{
+    border: 2px solid yellow;
+    background-color: lightblue;
+}
+.navbar-nav
+{
+    display: flex;
+    flex-direction: row;
+    gap:rem;
+}
+.nav-item
+{
+    display:flex;
+    align-items:center;
+    background: lightpink;
+
+}
+.dropdown-menu
+{
+    display: flex;
+    flex-wrap: row;
+    gap: rem;
+
+}
+.form-inline
+{
+    float: right;
+    margin-top:0;
+}
+*
+{
+    margin:5px;
+    background-color: ligt bg-warning;
+    
+}
+carousel-inner img {
+    width: 100%;
+    height: 500px; /* adjust the height as needed */
+    object-fit: cover;
+    flex-direction: row;
+  }
+
+  
+
+.carousel-inner .carousel-item:nth-child(2) img {
+    height: 500px;
+    width: 1500px; /* adjust the height as needed */
+    object-fit: cover;
+    flex-direction: row;
+  }
+  carousel-inner .carousel-item:nth-child(3) img {
+    height: 500px;
+    width: 15000px; /* adjust the height as needed */
+    object-fit: cover;
+    flex-direction: row;
+    }
+    arousel-inner {
+display: flex;
+flex-direction: row;
+}
+
+.carousel-item {
+flex: 1;
+width: 33.33%; /* adjust the width as needed _/
+margin: 10px; /_ add some margin for spacing */
+}
+.card
+{
+    text-decoration-color: brown;
+    font-style:italic ;
+    width: 500px;
+}
+p{
+    text-emphasis-color: red;
+    font-style: bold;
+    font-size: l000px;
+    font-style: italic;
+}
+a{
+    font-style: italic;
+    font-size: medium;
+}
+.card-img-top {
+    width: 100%;
+    height: 300px; /* adjust the height as needed */
+    object-fit: cover;
+    }
+    card {
+        display: inline-block;
+        margin: 10px;
+        width: 45%;
+        }
+        
+        
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 0.2px; /* adjust the gap value to decrease or increase the distance */
+    }
+    .btn {
+        background-color: #4CAF50; /* Green background _/
+        color: #fff; /_ White text _/
+        padding: 15px 32px; /_ Add some padding _/
+        text-align: center; /_ Center the text _/
+        text-decoration: none; /_ Remove underline _/
+        display: inline-block; /_ Display as inline-block _/
+        font-size: 16px; /_ Set font size _/
+        border: none; /_ Remove border _/
+        border-radius: 5px; /_ Add rounded corners _/
+        cursor: pointer; /_ Change cursor shape on hover */
+        }
+    .card2
+    {
+        font-family: inherit;
+        font-style: italic bold red;
+    }        
+    .btn1 {
+        background-color: #4CAF50; /* Green background _/
+        color: #fff; /_ White text _/
+        padding: 15px 32px; /_ Add some padding _/
+        text-align: center; /_ Center the text _/
+        text-decoration: none; /_ Remove underline _/
+        display: inline-block; /_ Display as inline-block _/
+        font-size: 16px; /_ Set font size _/
+        border: none; /_ Remove border _/
+        border-radius: 5px; /_ Add rounded corners _/
+        cursor: pointer; /_ Change cursor shape on hover */
+        } 
+        *
+        {
+            background-color: lightpink;
+        } 
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background-color: #f0ad4e; /* add your background color */
+            z-index: 1000; /* add this to ensure the navbar stays on top */
+            }
+            img.slide
+            { 
+                height: 200px;
+                width: 2000px;
+            }
+            .text
+            {
+                text-align: center;
+            }

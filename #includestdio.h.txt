@@ -1,0 +1,22 @@
+#include<stdio.h>
+#define MAX 20
+int main()
+{
+int bsize[MAX],fsize[MAX],nb,nf;
+int temp,low=1000;
+static int bflag[MAX],fflag[MAX];
+int i,j;
+printf("enter the number of blocks");
+scanf("%d",&nb);
+for(i=00;i<=nb;i++)
+{
+printf("enter the size of memory block %d\n");
+printf("enter the number of files");
+scanf("%d",&nf);
+for(i=0;i<=nf;i++)
+{
+printf("enter the block size");
+sanf("%d",&fsize);
+
+
+

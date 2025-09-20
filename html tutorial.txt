@@ -1,0 +1,134 @@
+<html>
+<head>
+    <link rel="stylesheet" href="fs.css">
+
+<style>
+h1{color:black;}
+p{color: black;}
+
+</style>
+
+<body>
+
+<h1 id="head2">MUSALIAR COLLEGE OF ENGINEERING AND TECHNOLOGY
+PATHANAMTHITTA</h1> 
+<ul>
+    <li>HOME</li>
+    <li>SERVICE</li>
+    <li>ABOUT US</li>
+    <li>CONTACT US</li>
+</ul>
+<p><b><i><H1>it is one and only one college with NBA accreditation in pathanamthitta .We have skilled teachers with lot of practical experience. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minima illum facere tenetur reiciendis quas totam neque dolorum assumenda consequatur voluptatibus aut vitae, impedit exercitationem, at maxime quidem eius expedita alias!</b><i></H1></p>
+
+<a href="file:///C:/Users/Sreenath/Desktop/sreenath/dept1.html">
+
+
+<img src="C:\Users\Sreenath\Pictures\6412b0e2-4389-494d-b7fe-c76b644e8cf8-1588593770.jpg" align="center" width=1500"px" height="300">
+
+</a>
+<h2  id="head1" align="center">DEPARTMENT</h2>
+<table border="1" bordercolor="black" align="center" width=500"px" bgcolor="red" cellspacing="1">
+<tr>
+<td><b><H3>NUMBER</b></H3></td>
+<td><b><H3>DEPT</b></H3></td>
+<td><b><H3>COUNT</b></H3></td>
+</tr>
+<tr>
+<td>1</td>
+<td>ce</td>
+<td>60</td>
+</tr>
+<td>2</td>
+<td>cse</td>
+<td>60</td>
+</tr>
+<tr>
+<td>3</td>
+<td>eee</td>
+<td>60</td>
+</tr>
+<tr>
+<td>4</td>
+<td>ece</td>
+<td>60</td>
+</tr>
+<tr>
+<td>5</td>
+<td>me</td>
+<td>120</td>
+</tr>
+<tr>
+<td colspan="4"><b>total count=360</b></td>
+</tr>
+</table>
+<div>
+<h3 id="head3"><H3>registration form</H3></h3> 
+<form> 
+<label for="user name">user name</label>
+<input type="text" name="user name" id="user name">
+<br>
+<label>password</label>
+<input type="text" name="password" id="password">
+<br>
+<label for="email">Email</label>
+<input type="text" name="email" id="email">
+<br>
+
+<div>
+<input type="radio" name="gender" id="male">
+<label for="male">Male</label>
+<input type="radio" name="gender" id="female">
+<label for="Female">Female</label>
+<input type="radio" name="gender" id="others">
+<label for="others">Others</label>
+</div>
+<div>
+<h4><H4>plus two stream</H4></h4>
+<input type="checkbox" name="stream" id="computer science">
+<label for computer science>COMPUTER SCIENCE</label>
+<input type="checkbox" name="stream" id="biology science">
+
+<label for="biology science">BIOLOGY SCIENCE</label>
+
+
+</div>
+<div>
+<h5><H4>state </H4></h5>
+<label for="state">state</label>
+<select name="state" id="state">
+<option value="kerala">kerala</option>
+<option value="tamil nadu">tamil nadu</option>
+<option value="karnataka">karnataka</option>
+</select>
+
+
+</div>
+
+<div>
+<h6 id="head4">ADDRESS</h6>
+<label for="address">ADDRESS</label><br>
+<textarea name="address" id="address" cols="30" rows="20"></textarea>
+
+
+
+</div>
+<div>
+<h7><H4>upload photo</H4></h7>
+<label for="photo">upload</label>
+<input type="file" name="photo" id="photo">
+</div>
+
+
+</form>
+
+</div>
+<a href="file:///C:/Users/Sreenath/Desktop/table.html">go to nextpage</a>
+<div id="container">
+    <div id="div1"></div>
+    <div id="div2"></div>
+    <div id="div3"></div>
+    <div id="div4"></div>
+</div>   
+</body>
+</head>
+</html>

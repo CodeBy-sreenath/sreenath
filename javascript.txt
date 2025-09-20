@@ -1,0 +1,226 @@
+document.write("<h1>learn javascript</h1>");
+alert("helloworld");
+console.log("helloworld");
+var person;
+//string
+var person="john";
+let person1="smith";
+document.write(person);
+document.write("<br>");
+document.write(typeof person) 
+//number
+var number=10;
+//boolean
+var js=true;
+//undefined
+var test1;
+//null
+var test2=null;
+var a=10;
+var b=5;
+document.write(a+b);
+document.write(a==b);
+//=== identical oprator.it focus 
+document.write(a===b);
+//logical and=comparison
+document.write(a==10 && b==5);
+//or oprator
+document.write(a==10|| b==20);
+//logical not
+document.write(!(b==5));
+if(a>0)
+{
+    document.write("positive");
+}
+else{
+    document.write("negative");
+}
+
+var c="A";
+switch(c)
+{
+    case "A":
+        document.write("Apple");
+        break;
+        case "B":
+            document.write("bat");
+            break;
+            case "C":
+            document.write("Cat");
+            break;
+            case "D":
+            document.write("Dog");
+            break;
+            default:
+                document.write("invalid");
+                break;
+}
+for(var i=1;i<=5;i++)
+    {
+        document.write("hello weorld" + "<br>");
+    }
+    var i=1;
+    while(i<=5)
+        {
+            document.write(i + "<br>");
+            i++;
+        }  
+        var i=1;
+        do{
+            document.write("hello" + "<br>");
+            i++;
+
+        } 
+        while(i<=5)       
+//function greetings(name)
+        //{
+           // document.write("goodmorning" +  name + "<br>");
+        
+                  
+       // greetings("john") ;
+       function sum(n,m)
+       {
+        document.write(n+m);
+       } 
+       sum(10,20);  
+var animal=["lion","tiger","elepahant"];
+document.write[animal[0]];
+animal[0]="elephant";   //replace
+var x=animal.length;    //find length
+document.write(x);
+for(var i=0;i<x;i++)
+{
+    document.write(animal[i] + "<br>");
+}
+
+animal[3]="fox";
+animal.push("fox");   //adding an element
+animal.shift();  //first element delete
+animal.pop();    //last element
+animal.splice(2,1); // index number and number of elements to be delete
+animal.sort();   //sorting
+var number=[20,50,40,90,10];
+number.sort();
+document.write(number);
+document.write(number[0]+number[3]);
+var text="javascript";
+document.write(text[0]); //for getting j
+document.write(text.charAt(2)); //letters in index number
+var text1="learn";
+document.write(text1.concat(text));   // concatenation
+document.write(text.toUpperCase()); //for converting small letter into capital leytter
+document.write(text.slice(0,4));
+var a=prompt("enter the number");
+var b=prompt("enter the second number");
+var c=a+b;
+var c=parseInt(a)+parseInt(b);
+document.write(+c);
+document.write("<br>");
+if(a%2==0)
+{
+    document.write("positive");
+}
+else{
+    document.write("negative");
+}
+var i;
+for(i=1;i<=10;i++)
+{
+    document.write(i);
+}
+var i;
+var f=1;
+var n=prompt("enter the number");
+for(i=1;i<=n;i++)
+{
+    f=f*i;
+}
+document.write("factorial is" +f);
+function odd()
+{
+    
+    var x=prompt("enter the fist number");
+    var y=prompt("enter the second number");
+    var result=parseInt(x)+parseInt(y);
+    document.write(+result);
+}
+odd();
+//mathobject
+var a=9;
+document.write(Math.sqrt(a));//squre root
+document.write(Math.abs(a));
+document.write(Math.min(10,3,7)); //used to find minimum number
+// max for maximum
+document.write(Math.pow(2,3));
+var a=5.3;
+document.write(Math.floor(a));
+document.write(Math.ceil(a));
+document.write(Math.random());
+//document object module
+//var a=document.getElementById("head1");
+//a.innerHTML="LEARNJAVASCRIPT";//helloworld is changed to learnjavascript
+//a.style.color="blue";
+//USING CLASS
+var a=document.getElementsByClassName("head1");
+a[0].innerHTML="GOODMORNING";
+var a=document.querySelectorAll("h1");
+a[0].innerHTML="learnhtml";
+a[1].style.color="red";
+var a=document.querySelectorAll(".hclass");
+a[1].style.color="red";
+var a=document.querySelectorAll("#head1");
+a[0].innerHTML="learn";
+var heading=document.createElement("h1");
+function create()
+{
+    heading.innerHTML="helloworld";
+    document.body.appendChild(heading);
+}
+function remove()
+{
+    heading.remove();
+
+}
+var heading=document.getElementById("head");
+var btn=document.getElementById("btn");
+btn.addEventListener("click",changeColor);
+heading.addEventListener("mouseover",changeBG)
+function changeColor()
+{
+    heading.style.color="red";
+}
+function changeBG()
+{
+heading.style.backgroundColor="blue";
+}
+let employee ={
+
+    name: "john",
+    position: "accountant",
+    salary: 3000,
+    getSalary: function()
+    {
+        document.write("salary of" + this.name + "is" + this.salary);
+    }
+}
+document.write(employee.name);
+class Employee{
+    constructor(name,position,salary)
+    {
+        this.name=name;
+        this.position=position;
+        this.salary=salary
+    }
+    GetSalary()
+    {
+        document.write("salary of" + this.name + "is" + this.salary);
+
+    }
+}
+let e1=new Employee("jojn","acc",3000);
+e1.GetSalary();
+class manager extends Employee{
+
+}
+let m1=new manager("smith","HR",45000);
+console.log(m1);

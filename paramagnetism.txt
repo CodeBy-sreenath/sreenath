@@ -1,0 +1,6 @@
+it is feebley attracted by external magnetic field.it has a positive value of suseptibility.
+it has a positive magnetic moment.it attracts external magnetic field lines
+it has a non zero magnetic moment .when i is placed in anon uniform magnetic field
+it tends to move from weaker to stronger region.its magnetic field intensity is directly proportional 
+to the magnetization .the magnetic suseptability is inversely proportional to the 
+absolute temperature.its permiability is greater than that of free space

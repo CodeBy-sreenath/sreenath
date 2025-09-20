@@ -1,0 +1,3 @@
+Data structure
+it is a way of arranging data on a computer.There are two type data structure linear and nonlinear.linear data structure is data structure here
+the data isarranged in linear order.in non linear data structure elements are placed nonlinearly
